@@ -20,6 +20,6 @@ model = RandomForestClassifier()
 model.fit(X_train, y_train)
 
 # Save model
-joblib.dump(model, "model/model.pkl")
+joblib.dump(model, "model.pkl")
 
 print("Model saved successfully!")
